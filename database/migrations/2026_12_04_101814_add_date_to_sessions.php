@@ -13,6 +13,7 @@ return new class extends Migration
     {
         Schema::table('sessions', function (Blueprint $table) {
             //
+            $table->string('date')->nullable()->after('mode'); ;
         });
     }
 
@@ -23,6 +24,7 @@ return new class extends Migration
     {
         Schema::table('sessions', function (Blueprint $table) {
             //
+            $table->dropColumn('date');
         });
     }
 };
