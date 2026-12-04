@@ -67,7 +67,7 @@
                             {{-- <th>Customer</th>
                             <th>Start Location</th>
                             <th>End Location</th> --}}
-                           <th>Discharge Date</th>
+                           <th>Session Date</th>
                             <th>Date Recorded</th>
                             <th>Time</th>
                     
