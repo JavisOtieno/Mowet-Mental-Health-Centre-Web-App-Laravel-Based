@@ -67,8 +67,8 @@
                             {{-- <th>Customer</th>
                             <th>Start Location</th>
                             <th>End Location</th> --}}
-                           
-                            <th>Date</th>
+                           <th>Discharge Date</th>
+                            <th>Date Recorded</th>
                             <th>Time</th>
                     
                             
@@ -93,7 +93,7 @@
 {{-- <td>{{ $session['customer'] ? $session['customer']['name']  . ($session['customer']->trashed() ? ' (Deleted Customer)' : '') : 'Deleted Customer'}}
 <td>{{$session['start_location']}}</td>
 <td>{{$session['end_location']}}</td> --}}
-
+<td>{{date('d-M-Y', strtotime($session['date']))}}</td>
 <td>{{date('d-M-Y', strtotime($session['created_at']))}}</td>
 <td>{{date('H:i', strtotime($session['created_at']))}}</td>
 
