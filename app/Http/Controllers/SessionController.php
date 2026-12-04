@@ -41,6 +41,7 @@ class SessionController extends Controller
         $incomingFields=$request->validate([
             'title'=>'required|string|max:255',
             'mode'=>'required|string|max:255',
+            'date'=>'required|string|max:255',
             'counsellor_id'=>'required|integer|exists:counsellors,id',
         ]);
         //return $incomingFields;
@@ -67,6 +68,7 @@ class SessionController extends Controller
         $incomingFields=$request->validate([
             'title'=>'required|string|max:255',
             'mode'=>'required|string|max:255',
+            'date'=>'required|string|max:255',
             'counsellor_id'=>'required|integer|exists:counsellors,id',
         ]);
 
