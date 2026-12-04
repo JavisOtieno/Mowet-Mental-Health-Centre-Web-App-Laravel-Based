@@ -11,6 +11,7 @@ class Session extends Model
     protected $fillable = [
         'title',
         'mode',
+        'date',
         'counsellor_id',
         // Add any other columns you want to mass-assign later
         // 'scheduled_at',

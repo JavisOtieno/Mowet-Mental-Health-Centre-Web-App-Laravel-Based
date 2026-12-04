@@ -65,6 +65,10 @@
                                 <label for="mode" class="form-label">Mode</label>
                                 <input type="text" class="form-control" name="mode" id="mode" placeholder="Mode" value="{{ old('mode', $session['mode']) }}" autocomplete="mode">
                             </div>
+                            <div class="form-group">
+                                <label for="date" class="form-label">Date</label>
+                                <input type="date" class="form-control" name="date" id="date" placeholder="Date" value="{{ old('date', $session['date']) }}" autocomplete="date">
+                            </div>
                             {{-- <div class="form-group">
                                 <label for="counsellor_id" class="form-label">Counsellor Id</label>
                                 <input type="text" class="form-control" name="counsellor_id" id="counsellor_id" placeholder="Counsellor Id" value="{{ old('counsellor_id', $session['counsellor_id']) }}" autocomplete="counsellor_id">

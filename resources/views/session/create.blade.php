@@ -60,6 +60,10 @@
                                 <label for="mode" class="form-label">Mode</label>
                                 <input type="text" class="form-control" name="mode" id="mode" placeholder="Mode" value="{{ old('mode', '') }}" autocomplete="mode">
                             </div>
+                             <div class="form-group">
+                                <label for="date" class="form-label">Date</label>
+                                <input type="date" class="form-control" name="date" id="date" placeholder="Date" value="{{ old('date', '') }}" autocomplete="date">
+                            </div>
 
                          
 
